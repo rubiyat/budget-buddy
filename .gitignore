@@ -1,0 +1,156 @@
+# Created by Apache Maven / Spring Boot / Java projects & IDEs
+
+### Target & Build Outputs ###
+target/
+build/
+out/
+bin/
+dist/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Compiled Java Artifacts ###
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+### Maven & Gradle ###
+.mvn/.tpv
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.tsv
+.gradle/
+
+### Secrets & Environment Files ###
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea_modules/
+
+### Eclipse / STS ###
+.apt_generated
+.apt_generated_tests
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+*.code-workspace
+.history/
+
+### Logs & Diagnostics ###
+*.log
+logs/
+hs_err_pid*
+replay_pid*
+.attach_pid*
+
+### Database & Storage ###
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+h2/
+.dbeaver/
+
+### Code Coverage & Analysis ###
+.sonar/
+.scannerwork/
+.stryker-tmp/
+coverage/
+*.lcov
+jacoco.exec
+jacoco-resources/
+
+### Operating System Files ###
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+### Temporary & Editor Files ###
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+.netrwhist
+
+### Node / Web Assets (if applicable) ###
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+### Docker (local overrides only — never commit local secrets) ###
+docker-compose.override.yml
+docker-compose.local.yml
+
+### Spring Boot local profile (may contain local DB passwords) ###
+application-local.properties
+application-local.yml
+*-local.properties
+*-local.yml
+
+### Java Heap & Thread Dumps (can contain sensitive runtime data) ###
+*.hprof
+*.dump
+java_pid*.log
+
+### Spring Boot PID file ###
+application.pid
+RUNNING_PID
+
+### MapStruct generated sources (auto-generated, no need to track) ###
+.apt_generated/
+generated-sources/
+
+### IntelliJ shelf & workspace (personal IDE state) ###
+.idea/shelf/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/httpRequests/
