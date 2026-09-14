@@ -1,7 +1,7 @@
-package com.rubiyat.budgetBuddy.service.impl;
+package com.rubiyat.budgetBuddy.serviceImpl;
 
+import com.rubiyat.budgetBuddy.auth.JwtProperties;
 import com.rubiyat.budgetBuddy.common.exception.BadRequestException;
-import com.rubiyat.budgetBuddy.config.JwtProperties;
 import com.rubiyat.budgetBuddy.dto.request.LoginRequest;
 import com.rubiyat.budgetBuddy.dto.request.RegisterRequest;
 import com.rubiyat.budgetBuddy.dto.response.AuthResponse;
@@ -54,8 +54,7 @@ public class AuthServiceImpl implements AuthService {
         String jwt = tokenProvider.generateTokenFromUser(
                 savedUser.getId(),
                 savedUser.getEmail(),
-                savedUser.getRole().name()
-        );
+                savedUser.getRole().name());
 
         return AuthResponse.builder()
                 .accessToken(jwt)
@@ -68,8 +67,7 @@ public class AuthServiceImpl implements AuthService {
     @Override
     public AuthResponse login(LoginRequest request) {
         Authentication authentication = authenticationManager.authenticate(
-                new UsernamePasswordAuthenticationToken(request.getEmail(), request.getPassword())
-        );
+                new UsernamePasswordAuthenticationToken(request.getEmail(), request.getPassword()));
 
         SecurityContextHolder.getContext().setAuthentication(authentication);
         String jwt = tokenProvider.generateToken(authentication);

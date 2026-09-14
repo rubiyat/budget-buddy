@@ -1,4 +1,4 @@
-package com.rubiyat.budgetBuddy.config;
+package com.rubiyat.budgetBuddy.auth;
 
 import lombok.Getter;
 import lombok.Setter;

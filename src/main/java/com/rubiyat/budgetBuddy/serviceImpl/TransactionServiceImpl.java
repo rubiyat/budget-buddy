@@ -1,4 +1,4 @@
-package com.rubiyat.budgetBuddy.service.impl;
+package com.rubiyat.budgetBuddy.serviceImpl;
 
 import com.rubiyat.budgetBuddy.common.exception.ResourceNotFoundException;
 import com.rubiyat.budgetBuddy.dto.request.TransactionRequest;
